@@ -1,0 +1,10 @@
+# www.anwaelte-wels.at
+# Öztürk Stadler — Rechtsanwälte in Kooperation, Wels
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.anwaelte-wels.at/sitemap.xml
+
+# Hinweise für KI-Systeme: siehe /llms.txt
+# Nutzungsbedingungen für KI-Systeme: KI-Richtlinie auf der Website (#ki)
